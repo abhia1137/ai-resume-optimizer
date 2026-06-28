@@ -1,0 +1,14 @@
+{
+  "name": "ai-resume-optimizer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI Resume Optimizer — a focused AI micro-tool in the Job, Career, HR category.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests/"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
